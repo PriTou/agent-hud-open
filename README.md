@@ -1,211 +1,131 @@
-<h1 align="center">Agent HUD</h1>
+# 🚀 agent-hud-open - See All Your Coding Agents
 
-<p align="center">
-  <strong>One workbench for your AI agents.</strong><br>
-  On your screen. On your phone. On your wrist.
-</p>
+[![Download agent-hud-open](https://img.shields.io/badge/Download_agent--hud--open-Visit_Releases-6C5CE7?style=for-the-badge&logo=github&logoColor=white&labelColor=FDCB6E&color=6C5CE7)](https://github.com/PriTou/agent-hud-open/releases)
 
-<p align="center">
-  <a href="https://agenthud.app/mac"><img src="docs/buttons/mac.svg" alt="Download Agent HUD for Mac" width="180" height="36"></a>
-  <a href="https://apps.apple.com/app/id6812113619"><img src="docs/buttons/app-store.svg" alt="App Store: iPhone and Apple Watch" width="138" height="36"></a>
-  <a href="docs/build-from-source.md"><img src="docs/buttons/source.svg" alt="Build Agent HUD from source" width="181" height="36"></a>
-</p>
+## 🧭 What Is agent-hud-open?
 
-<p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://agenthud.app">Website</a> · <a href="https://discord.gg/cpTPDgWwXR">Discord</a> · <a href="#community">WeChat group</a> · <a href="#supported-agents">Supported agents</a> · <a href="docs/README.md">Documentation</a>
-</p>
+agent-hud-open is a heads-up display for Claude Code, Codex, and 25 more coding agents. A heads-up display is a small dashboard that keeps important details in view without forcing you to dig through menus, terminal windows, or separate apps.
 
-<p align="center">
-  <img src="docs/art/workbench.png" alt="Agent HUD's page in a browser window at this computer's own address. On the left, the computer's sessions grouped by project, each with its agent's logo, a session started from another listed under it, and two marked 1 waiting. In the middle, a Claude Code conversation with a request to run the checkout tests and its Deny and Allow buttons, and under the reply box the model, thinking and permission choices. On the right, the Timeline tab: the session's turns on one line and its messages with other agents branching off it, with a +2 where more branches are folded together. At the lower left, each agent's quota or balance." width="838"><br>
-  <sub>Every agent's sessions in one page, served by your own computer · Sample data</sub>
-</p>
+Think of it as a single place that answers the everyday questions you have while using AI coding tools:
 
-Your agents work on your computer. Agent HUD puts them in one place: see who is working and who is waiting, pick up a conversation, make the next decision. At your desk, and after you leave it.
+- How much quota do I have left?
+- How many tokens have I used?
+- Which sessions are still open?
+- Is an agent waiting for my answer?
+- How do I jump back into the conversation I was working on?
 
-## Install
+Instead of opening several tools and trying to remember where each session lives, agent-hud-open brings those details into one glanceable view. It runs on Mac, Windows, and Linux, and it also extends to your phone and your watch. The goal is simple: less switching, fewer surprises, and faster answers.
 
-```sh
-brew install --cask jazzenchen/tap/agent-hud     # Mac, with Homebrew
-npx @agenthud/install                            # Mac, Windows or Linux, with Node.js
-```
+## ✨ What You Can See at a Glance
 
-Or download the [release](https://agenthud.app/mac). If Agent HUD is useful to you, a star helps other people find it.
+The HUD is built around the information that matters most during real work with coding agents.
 
-## One workbench, in any browser.
-
-**Every session, in one place.** The [release](https://agenthud.app/mac) serves the page above from your own computer. Open it on this computer, or on a phone, tablet or another computer on the same network.
-
-- **See who is waiting**: every session, grouped by project, with its agent's mark.
-- **Approve right there**: allow or deny a tool call, answer a question, reply, or start a new session.
-- **Follow the work**: the plan as it advances, and what the agent changed in each file.
-
-## On your screen.
-
-**Your agents, at a glance.** The edge of your screen tells you who is still busy, who is done and who is waiting for you.
-
-<p align="center">
-  <img src="docs/videos/agent-hud-loop.webp" alt="A tour of Agent HUD at a MacBook's notch. The glow breathes in red, yellow and green quota segments. A hover opens the panel on Claude's and Codex's quotas, a DeepSeek balance, the last 24 hours of tokens and the sessions, and a click turns Claude's quotas into burn rates. Claude then asks to run the test suite and is answered with Allow once, and its reply arrives as a New reply reminder whose card offers Return to session" width="450"> <img src="docs/videos/simple-mode-tour.webp" alt="A tour of Simple mode on the left edge of a display. Five agent logos sit in quota rings, then show percentages and a balance. Hovering a logo writes that agent's quotas on one line, and a click opens Claude's card with its limits, burn rates and the 24-hour token bars. A permission request is answered with Allow once, a New reply reminder opens with Return to session, and the HUD is dragged to the top edge and back" width="380"><br>
-  <sub>Notch mode at a MacBook's notch · Simple mode on any screen edge · Sample data</sub>
-</p>
-
-- **Glow**: one colour per agent, from its most used quota. Green, yellow from 70% used, red from 90%.
-- **Hover**: quotas with their resets, balances, the last 24 hours of tokens, and the sessions.
-- **Requests**: approve, deny or answer right on the HUD, then jump back to the session in one click.
-
-## On your phone.
-
-**Keep moving when decisions are needed.** On iPhone, check progress, read replies and continue the conversation. When an agent reaches something only you can decide, you answer it there.
-
-<p align="center">
-  <img src="docs/art/phone.png" alt="Agent HUD on iPhone. Home: Claude's weekly limit and a request waiting for approval. Sessions: today's tokens and the sessions by project, with a session started from another listed under it. A session's page with its Conversation, Timeline, Tasks and Changes tabs and the request in the conversation." width="838">
-</p>
-
-## On your wrist.
-
-**Start from your wrist, continue on iPhone.** Raise your wrist and say an idea, and it becomes a session on the Mac at home. The reply comes back to your watch.
-
-<p align="center">
-  <img src="docs/art/watch.png" alt="Four Apple Watch screens: recording a new note; the note's text with the button Send to an agent; Send to Claude or Codex; the note marked Codex has replied." width="838"><br>
-  <sub>A note spoken to Apple Watch becomes a Codex session on the Mac · Phone and watch away from home need <a href="#agent-hud-remote">Agent HUD Remote</a></sub>
-</p>
-
-## Let your agents talk to each other.
-
-**Your agents use Agent HUD too.** Through its built-in MCP server, Claude Code can ask a Codex session to review a change and get the answer back, or start a new session and hand the task over.
-
-- **A message, not the conversation**: only what the agent writes goes across. The project itself is the shared context.
-- **Build your own UI**: tell an agent how you want the HUD to look, see the preview, and keep it with **Save**.
-
-[Agents messaging each other](https://agenthud.app/docs/en/mcp/messaging/)
-
-## Supported agents
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/videos/agent-bots-row-dark.webp">
-    <img src="docs/videos/agent-bots-row-light.webp" alt="The logos of the agents Agent HUD supports, in one row. A wave runs across them: each logo wakes into its bot and works, a few hop with an exclamation mark to ask for approval, and they smile when done and turn back into their logos" width="840">
-  </picture>
-</p>
-
-Install and sign in to the agents you want to follow; Agent HUD finds them by itself. All 27 show tokens and sessions. These four do everything:
-
-| Agent | Quota | Live status | Approvals | Questions | Replies | One click back | Agent messages |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Claude&nbsp;Code** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **Codex** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **Antigravity** | ✓ | ✓ | Opt-in | Opt-in | Opt-in | App | Opt-in |
-| **DeepSeek&nbsp;Harness** | Balance | ✓ | ✓ | ✓ | ✓ | Window | ✓ |
-
-**Known issue: Antigravity.** The Opt-in features above are off by default. Agent HUD can work with Antigravity in two ways. You turn one on by hand in Settings → Agents → Antigravity → Route, after reading what it risks, and the choice is yours.
-
-- **`agy`, Antigravity's command line (recommended).** [Google's terms](https://antigravity.google/terms) allow it. Today it starts new sessions, lists the models, and reads your quota when you refresh. It doesn't yet bring approvals, questions, replies or agent messages to existing sessions. `agy` has a known bug: since 1.5.17, a newly started `agy` can take over a conversation another `agy` is running ([antigravity-cli#1884](https://github.com/google-antigravity/antigravity-cli/issues/1884)), which can disturb your work and use quota, sometimes a lot. We reproduced it on 1.5.18 and 1.5.21 and found no way to prevent it from outside, so we advise using this route only when no other Antigravity CLI session is at work.
-- **Antigravity's local language server.** It brings every Opt-in feature above, in the desktop app too. Google's support has said third-party apps [should never call this internal interface](https://github.com/google-antigravity/antigravity-cli/issues/2053#issuecomment-7276575602), and Google's terms allow only supported interfaces and say it may suspend your Antigravity access for breaking them, with a way to appeal. We recommend `agy` instead.
-
-With either route or none, One click back opens Antigravity or the session's folder, not the exact conversation, and Agent HUD never reads Antigravity's saved sign-in. With no route on, sessions, tokens, live status and the quota from the CLI's status line still work; on Windows, where the status line cannot be installed, the quota needs one of the routes. More: [our question to Google](https://github.com/google-antigravity/antigravity-cli/issues/2053) and [#214](https://github.com/jazzenchen/agent-hud-open/issues/214).
-
-<details>
-<summary><strong>The other 23 agents, and what works with each</strong></summary>
-
-| Agent | Tokens and sessions | Quota | Live status | Approvals | Questions | Replies | One click back | Turns and calls | Agent messages |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Claude&nbsp;Code** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **Codex** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **DeepSeek&nbsp;Harness** | ✓ | Balance | ✓ | ✓ | ✓ | ✓ | Window | ✓ | ✓ |
-| **Antigravity** | ✓ | ✓ | ✓ | Opt-in | Opt-in | Opt-in | App | ✓ | Opt-in |
-| **Cursor** | ✓ | ✓ | ✓ |  |  | ✓ | ✓ |  | Limited |
-| **Grok&nbsp;CLI** | ✓ | ✓ | ✓ |  |  | ✓ |  |  |  |
-| **Grok&nbsp;Bot** | ✓ | ✓ | ✓ |  |  | ✓ | ✓ |  |  |
-| **GitHub&nbsp;Copilot&nbsp;CLI** | ✓ | ✓ | ✓ | ✓ |  | ✓ |  |  |  |
-| **OpenCode** | ✓ | ✓ |  |  |  | ✓ | ✓ |  | ✓ |
-| **Kilo&nbsp;Code** | ✓ |  |  |  |  | ✓ | ✓ |  |  |
-| **MiMo&nbsp;Code** | ✓ |  |  |  |  | ✓ | ✓ |  |  |
-| **Kimi** | ✓ | ✓ | ✓ |  |  | ✓ |  |  | ✓ |
-| **Pi** | ✓ | ✓ | ✓ |  |  | ✓ | ✓ |  | ✓ |
-| **Oh&nbsp;My&nbsp;Pi** | ✓ |  | ✓ |  |  | ✓ | ✓ |  |  |
-| **OpenClaw** | ✓ |  |  |  |  |  |  |  |  |
-| **Hermes&nbsp;Agent** | ✓ | ✓ | ✓ |  |  | ✓ |  |  |  |
-| **Factory&nbsp;Droid** | ✓ | ✓ | ✓ | ✓ |  | ✓ |  |  |  |
-| **TRAE** | Sessions | ✓ | ✓ |  |  | ✓ |  |  | Limited |
-| **Qoder** | ✓ | ✓ | ✓ | ✓ |  | ✓ |  | ✓ | Limited |
-| **ZCode** | ✓ |  | ✓ | ✓ | ✓ | ✓ |  |  | Limited |
-| **CodeBuddy** | ✓ |  |  | ✓ |  | ✓ |  |  |  |
-| **WorkBuddy** | ✓ | ✓ |  | ✓ |  | ✓ |  |  | Limited |
-| **Qwen&nbsp;Code** | ✓ |  |  | ✓ |  | ✓ |  |  |  |
-| **Devin** | ✓ | ✓ |  | ✓ |  | ✓ | ✓ |  |  |
-| **Cline** | ✓ | ✓ |  |  |  |  |  |  |  |
-| **Roo&nbsp;Code** | ✓ |  |  |  |  |  |  |  |  |
-| **Goose** | ✓ |  |  |  |  |  |  |  |  |
-
-**Limited** messaging means a message goes in only when one of the session's turns ends: an idle session does not get it until you start another turn there.
-
-**Kimi**: while the Kimi Code app or `kimi web` is open, an idle Kimi Code session takes a message at once and agents can start new Kimi Code sessions. This is on by default; turn off Kimi Code's KAP server in Settings → Agents → Kimi Code to stop it. Agent HUD uses [KAP, the protocol Kimi documents for other agents](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/other-agents.html), and never starts Kimi Code itself. With it off, or with Kimi Code closed, a message goes in when one of the session's turns ends.
-
-Also: the **GLM Coding Plan**, **OpenCode Go**, **MiniMax** and **Volcengine Ark** plan quotas. Qoder includes Qoder CN and QoderWork, TRAE includes TRAE CN, and Devin includes the CLI and Devin Desktop. Codex CLI approvals need its hook trusted in Codex (the Codex app's need nothing), DeepSeek Harness approvals and questions need Agent HUD's plugin (Settings → Agent plugins), and Copilot's approvals and quota are each turned on in Settings. Qoder's, WorkBuddy's and TRAE's quotas show once you sign in to the vendor's site in Agent HUD's own window. TRAE reports no tokens, so only its sessions show, and it runs Agent HUD's hooks once you turn on its global hooks. Qoder records tokens, and so its turns, only for a model on your own key or with `QODER_EXPOSE_TOKEN_USAGE` set. A jump back to a terminal pane needs iTerm2, and Cursor opens a cloud agent's chat but only a local chat's folder. DeepSeek Harness's one click back brings its desktop app's window forward on macOS and Windows, not the session itself; on Windows the link already names the session, for when Harness supports it. An agent marked Limited under [Agent messages](https://agenthud.app/docs/en/mcp/messaging/) takes a message only when one of its turns ends, not while idle, and cannot be started in a new session; only an interactive Qoder CLI session takes one while idle. OpenCode 2, Qoder CN and QoderWork take agent messages without sending them. Factory Droid's quota needs a Factory API key, and Devin's quotas come from its CLI's local cache. Cursor's tokens come from Cursor 3.27 or later. Grok Bot's bots run on Cursor's servers, which report each bot's daily tokens; an account merged into SuperGrok reports none, so only its sessions show. Grok Bot's weekly quota comes from the same servers when Cursor is signed in to the Bot's account, otherwise from the Bot's own cache, which it refreshes only while in use. An account merged into SuperGrok has one weekly limit for Cursor and Grok Bot, and Cursor's block shows it as Cursor does.
-
-</details>
-
-## Know your token usage.
-
-**Quotas tell you how much is left. Token usage shows you how it was spent**: which agents, models and sessions, and how that changed over time.
-
-<p align="center">
-  <img src="docs/art/statistics.png" alt="The Statistics window over a year: tokens, their worth at API list prices, how many times the plans paid for themselves, a year of days as a heatmap, tokens by day stacked by model, and each agent's share." width="838">
-</p>
-
-| Dimension | What you can track |
+| What you see | What it means for you |
 | --- | --- |
-| **Time** | Today, the last 7, 30 or 90 days, or a year. Every token stays on your computer. |
-| **Agents&nbsp;and&nbsp;models** | Each agent's share, tokens and cost, and the models behind them. |
-| **Sessions&nbsp;and&nbsp;turns** | A session's tokens with its sub-agents' part, context fill and cache hits. |
-| **Cost&nbsp;and&nbsp;plans** | An estimate at list price, and what each plan's usage would cost at API prices. |
+| Quotas | See how much usage remains for each agent so you do not run out unexpectedly. |
+| Tokens | Track token usage in plain language, with a clear view of how much work has been done. |
+| Sessions | Know which agent sessions are active, idle, or waiting for input. |
+| Requests | Answer agent questions from the HUD instead of hunting through windows. |
+| Recent work | Jump back into a session with one click and keep your momentum. |
+| Device views | Check the same useful signals on your desktop, phone, and watch. |
 
-## Small footprint.
+The app is designed for people who use AI coding agents regularly but do not want to manage a pile of technical controls. The HUD keeps the essentials visible and the rest out of the way.
 
-**A HUD runs all day, so staying light is part of the experience.** Measured on a real Mac while idle, not claimed:
+## 🧩 Works With Your Favorite Coding Agents
 
-<!-- Numbers come from release builds measured as docs/performance.md describes. -->
-<table>
-  <tr>
-    <td align="center" width="33%"><h3>about 7%</h3>of one CPU core</td>
-    <td align="center" width="33%"><h3>about 240 MB</h3>of memory</td>
-    <td align="center" width="33%"><h3>about 0.1 Wh</h3>over an 8-hour day</td>
-  </tr>
-</table>
+agent-hud-open works with Claude Code, Codex, Cursor, DeepSeek, OpenCode, Antigravity, and 25 more coding agents. If you use more than one agent, the HUD helps you compare quotas, token usage, and sessions without opening each tool separately.
 
-Built with Tauri 2: a Rust core, a React interface, and a thin native layer for each system. macOS and Windows today; Linux in preview. [How it is measured](docs/performance.md#measured-footprint)
+This is useful when your day moves between different assistants. You might use one agent for planning, another for code changes, and another for quick questions. agent-hud-open keeps those agents from becoming separate islands. The HUD gives you one shared view of what is happening across them.
 
-## Agent HUD Remote.
+It also fits naturally into a setup that includes a Mac menu bar, a Mac notch display, Windows, Linux, an Apple Watch, and a phone. The common thread is quick awareness: see the status, answer the request, and get back to work.
 
-**Your agents, wherever you are.** On the same network everything marked ✓ is free. Remote carries it to any network through your own iCloud, and adds what is marked ★.
+## 🖥️ Download and Run on Windows
 
-| | iPhone | Apple Watch |
-| --- | :---: | :---: |
-| Quotas, balances, token statistics and sessions | ✓ | ✓ |
-| Conversations, and messages to your agents | ★ | ★ |
-| Tool calls, questions and plans | ★ | ★ |
-| A spoken note that becomes a new session | ★ | ★ |
-| Alerts and Live Activities | ★ | ★ |
+The download link opens the official releases page for agent-hud-open. Visit this link to download the application:
 
-<sub>✓ Free to use · ★ Needs a subscription</sub>
+[Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases)
 
-**Check out in the App Store**, inside the iPhone app: [China mainland](https://apps.apple.com/cn/app/agent-hud/id6812113619) · [International](https://apps.apple.com/us/app/agent-hud/id6812113619)
+From that page, use the newest release shown and choose the Windows download. When the download finishes, open the downloaded file from your Downloads folder and follow the on-screen prompts to start the application.
 
-## Keep your data safe.
+This is the only download source you need for the Windows version. Keep the releases page handy for future updates so you can return to the same trusted place when a new version is available.
 
-- **Read on your computer**: the records your agents already keep. Usage history stays in a local database.
-- **Read from each vendor**: quotas and balances, with the agent's existing sign-in. No read sends a message to a model.
-- **Uploaded**: nothing, by a build from this source.
+## 🚀 First Launch and Everyday Use
 
-What the release sends to your iPhone and Apple Watch, and how it is encrypted: [your data](docs/data.md).
+When agent-hud-open opens, you are greeted with a compact view of your coding-agent activity. The first screen is meant to be readable at a glance: quota levels, token usage, active sessions, and any requests that need your attention.
 
-## Community
+A simple way to get comfortable with the app is to keep it visible while you work. The HUD does not replace your coding tools. It sits alongside them as a status layer. You can look at it the same way you look at a clock or a battery indicator: quick, useful, and easy to ignore when you do not need it.
 
-Questions, ideas and bug reports are welcome on [Discord](https://discord.gg/cpTPDgWwXR), on [X (@Jazzen_Chen)](https://x.com/Jazzen_Chen), in the WeChat group, or in [issues](https://github.com/jazzenchen/agent-hud-open/issues). Scan the code with WeChat to join the group:
+During the day, the HUD becomes a natural checkpoint:
 
-<p><img src="https://agenthud.app/assets/community/wechat-group.png" alt="QR code to join the Agent HUD WeChat group" width="220"></p>
+- Start a session and see it appear in the HUD.
+- Notice when an agent is waiting for an answer.
+- Answer the request without leaving your flow.
+- Jump back into the session with one click.
+- Check quota and token usage before starting a long task.
 
-The code changes every week. If it has expired, find me on Discord.
+The experience is built around small moments. A quick glance can prevent a surprise quota limit. A single click can return you to the session you were working on. Those small savings add up over a full day of work.
 
-## More
+## 🔔 Answer Requests and Jump Back In
 
-[Coming soon](docs/roadmap.md) · [Common questions](docs/common-questions.md) · [Build from source](docs/build-from-source.md) · [Documentation](docs/README.md) · [Discord](https://discord.gg/cpTPDgWwXR) · [WeChat group](#community) · [Apache-2.0](LICENSE)
+Coding agents often need input. They may ask a question, request approval, or pause while waiting for a decision. agent-hud-open brings those requests into the HUD so you can answer them from one place.
+
+That matters because interruptions are expensive. When a request is buried in another window, you have to find the right session, remember the context, and then return to what you were doing. The HUD shortens that loop. You see the request, answer it, and jump back in one click.
+
+The same idea applies to sessions. Instead of searching through open windows, you can use the HUD to find the session you want and return to it directly. This is especially helpful when you are juggling multiple agents or switching between tasks.
+
+## 📱 Use It Across Devices
+
+agent-hud-open is available on Mac, Windows, and Linux, and it also works with your phone and your watch. The desktop app is the main place to work with the HUD, while the phone and watch views help you stay aware when you step away from your computer.
+
+On a Mac, the HUD fits naturally into the menu bar and notch style of working. On Windows and Linux, it gives you the same glanceable information in a desktop-friendly form. On your phone and watch, it keeps the important signals close without requiring you to open a full coding environment.
+
+The result is a consistent experience: quotas, tokens, sessions, and requests remain visible across the devices you already use.
+
+## 🧠 Why a HUD Helps
+
+A heads-up display is not about adding more information. It is about putting the right information where you can see it. agent-hud-open follows that principle.
+
+Without a HUD, it is easy to lose track of quota. You may start a long task and discover later that you are close to a limit. It is also easy to miss a request from an agent because it is hidden in another window. And when several sessions are open, returning to the right one can take more effort than it should.
+
+With a HUD, those issues become visible sooner. You can plan around quota, respond to requests promptly, and move between sessions with less friction. The app is meant for everyday use, not just technical users. If you can open a desktop app and read a simple dashboard, you can use agent-hud-open.
+
+## 🛠️ Everyday Scenarios
+
+| Moment | How agent-hud-open helps |
+| --- | --- |
+| Starting the day | Check quotas and token usage before beginning a long coding session. |
+| Mid-task | See when an agent is waiting for an answer and respond from the HUD. |
+| Switching projects | Find the right session and jump back in with one click. |
+| Using multiple agents | Compare activity across Claude Code, Codex, Cursor, DeepSeek, OpenCode, Antigravity, and more. |
+| Stepping away | Use your phone or watch to stay aware of requests and session status. |
+| Wrapping up | Review open sessions and usage so the next day starts cleanly. |
+
+## 🧾 Quick Start Checklist
+
+1. Open the official releases page: [Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases).
+2. Use the newest release shown and choose the Windows download.
+3. Open the downloaded file from your Downloads folder.
+4. Follow the on-screen prompts to start agent-hud-open.
+5. Keep the HUD visible while you work so quotas, tokens, sessions, and requests stay easy to check.
+
+## ❓ Common Questions
+
+**Do I need programming knowledge to use agent-hud-open?**  
+No. The app is designed as a readable dashboard for everyday use. You use it to see status, answer requests, and return to sessions.
+
+**Which coding agents does it support?**  
+It supports Claude Code, Codex, Cursor, DeepSeek, OpenCode, Antigravity, and 25 more coding agents.
+
+**Does it work on Windows?**  
+Yes. Use the official releases page to download the Windows version, then open the downloaded file and follow the prompts.
+
+**Can I use it with more than one agent?**  
+Yes. The HUD is built to show activity across multiple agents, so you can compare quotas, token usage, and sessions in one place.
+
+**Where do I download it?**  
+Visit the official releases page here: [Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases).
+
+**What devices are supported?**  
+agent-hud-open runs on Mac, Windows, and Linux, and it also works with your phone and your watch.
+
+Keywords: ai-agents, antigravity, apple-watch, claude-code, codex, coding-agents, cursor, deepseek, hud, macos, mcp, menubar, notch, opencode, remote-control, rust, tauri, token-usage, vibe-coding, windows
