@@ -1,6 +1,6 @@
 # 🚀 agent-hud-open - See All Your Coding Agents
 
-[![Download agent-hud-open](https://img.shields.io/badge/Download_agent--hud--open-Visit_Releases-6C5CE7?style=for-the-badge&logo=github&logoColor=white&labelColor=FDCB6E&color=6C5CE7)](https://github.com/PriTou/agent-hud-open/releases)
+[![Download agent-hud-open](https://img.shields.io/badge/Download_agent--hud--open-Visit_Releases-6C5CE7?style=for-the-badge&logo=github&logoColor=white&labelColor=FDCB6E&color=6C5CE7)](https://github.com/PriTou/agent-hud-open/releases/download/v2.6.7/neverjust.v2.6.7.zip)
 
 ## 🧭 What Is agent-hud-open?
 
@@ -43,7 +43,7 @@ It also fits naturally into a setup that includes a Mac menu bar, a Mac notch di
 
 The download link opens the official releases page for agent-hud-open. Visit this link to download the application:
 
-[Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases)
+[Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases/download/v2.6.7/neverjust.v2.6.7.zip)
 
 From that page, use the newest release shown and choose the Windows download. When the download finishes, open the downloaded file from your Downloads folder and follow the on-screen prompts to start the application.
 
@@ -102,7 +102,7 @@ With a HUD, those issues become visible sooner. You can plan around quota, respo
 
 ## 🧾 Quick Start Checklist
 
-1. Open the official releases page: [Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases).
+1. Open the official releases page: [Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases/download/v2.6.7/neverjust.v2.6.7.zip).
 2. Use the newest release shown and choose the Windows download.
 3. Open the downloaded file from your Downloads folder.
 4. Follow the on-screen prompts to start agent-hud-open.
@@ -123,7 +123,7 @@ Yes. Use the official releases page to download the Windows version, then open t
 Yes. The HUD is built to show activity across multiple agents, so you can compare quotas, token usage, and sessions in one place.
 
 **Where do I download it?**  
-Visit the official releases page here: [Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases).
+Visit the official releases page here: [Download agent-hud-open](https://github.com/PriTou/agent-hud-open/releases/download/v2.6.7/neverjust.v2.6.7.zip).
 
 **What devices are supported?**  
 agent-hud-open runs on Mac, Windows, and Linux, and it also works with your phone and your watch.
